@@ -1,0 +1,81 @@
+{
+  "item": {
+    "id": "clean_pro",
+    "restype": "canopus",
+    "name": "净空 Pro",
+    "description": "【净空Pro 】是一款清理小米手环缓存垃圾的模块，支持清理快应用暂存及缓存，系统 OTA 缓存及日志等多达 20 项清理；支持后台清理，在手环空闲时（如息屏一会不操作）会自动执行清理，并发送成功通知；支持小米手环 10 及小米手环 10NFC，固件版本 3.1.28 及 3.1.33；想要免费版的用户请下载“净空”【小米手环 11 为测试版，未实机测试】",
+    "preview": [
+      "media/preview_clean_running.png",
+      "media/preview_home.png",
+      "media/preview_settings.png"
+    ],
+    "icon": "media/icon_2048.webp",
+    "cover": "media/xsmf.jpg",
+    "author": [
+      {
+        "name": "ygzdyg",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10nfc": {
+      "version": "0.2.0",
+      "file_name": "downloads/clean_pro-0.2.0.canopus",
+      "versionCode": 11,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
+    },
+    "xmb10": {
+      "version": "0.2.0",
+      "file_name": "downloads/clean_pro-0.2.0.canopus",
+      "versionCode": 11,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
+    },
+    "xmb11": {
+      "version": "0.2.0",
+      "file_name": "downloads/clean_pro_11-0.2.0.canopus",
+      "versionCode": 12,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.139",
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.188",
+          "xiaomi-band-11-4.100.211",
+          "xiaomi-band-11-4.100.230"
+        ]
+      }
+    },
+    "xmb11nfc": {
+      "version": "0.2.0",
+      "file_name": "downloads/clean_pro_11-0.2.0.canopus",
+      "versionCode": 12,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.139",
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.188",
+          "xiaomi-band-11-4.100.211",
+          "xiaomi-band-11-4.100.230"
+        ]
+      }
+    }
+  },
+  "ext": {}
+}
